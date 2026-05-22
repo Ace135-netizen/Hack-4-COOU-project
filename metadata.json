@@ -1,0 +1,6 @@
+{
+  "name": "Help4Study",
+  "description": "Transform lectures, PDFs, and notes into customized study guides and interactive flashcard decks, exportable to Google Docs and Google Slides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
